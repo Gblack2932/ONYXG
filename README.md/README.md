@@ -1,0 +1,43 @@
+# Onyx G vs Space Drones
+
+A **Ghetto Geekz** arcade shooter. Onyx G defends the block server. Cranium sent the drones.
+
+**▶ Play it live: https://gblack2932.github.io/ONYXG/**
+
+No downloads. No sign-up. Works on your phone and your computer — tap/click to start, then play.
+
+## How to play
+
+Survive the block. Protect the **Block Server**, run up your score, and defeat **Cranium**.
+
+- **MOVE** — arrow keys
+- **SHOOT** — space
+- **DASH** — shift
+- **POWER UPS** — grab them when they drop; they turn the tide
+- **OBJECTIVE** — protect the Block Server, survive, defeat Cranium
+
+## Modes
+
+- **START GAME** — the arcade run
+- **VS MODE** — head-to-head
+- **HOW TO PLAY** — the in-game tutorial
+- **CREDITS** — who made it
+
+## Music
+
+All music by **Hound Da GOD** — eight cues from the original game, with "Better Pray" as the score's vocal track. Masters and publishing: Ghetto Geekz (one-stop).
+
+## Tech
+
+Converted from the original Python/Pygame desktop game to run in the browser (Pygame → WebAssembly via pygbag). The game code, sprites, and music are the original production — the conversion changed how it loads, not what it is. Deployed with GitHub Pages from this repo.
+
+## Upgrade log
+
+**Dec 27, 2026 — Deployed**
+- Onyx G vs Space Drones goes live on GitHub Pages, playable in the browser
+- Optimization pass: the game's heaviest art processing is pre-baked, cutting load from minutes to seconds; package ~23 MB
+
+**The original** — a desktop Python/Pygame build by Gary Black (Ghetto Geekz).
+
+---
+*A Ghetto Geekz game. Just Overtown.*
