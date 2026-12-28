@@ -39,5 +39,7 @@ Converted from the original Python/Pygame desktop game to run in the browser (Py
 
 **The original** — a desktop Python/Pygame build by Gary Black (Ghetto Geekz).
 
+**Dec 27, 2026 — Arcade Profile**
+- Onyx G now folds every session into the shared recursive Arcade Profile (gg.arcade.v1) shared by all Ghetto Geekz games on this domain — repeat play builds your tier across the whole arcade, exportable later into the Ghetto Geekz game.
+*A Ghetto Geekz game. Just Overtown*.
 ---
-*A Ghetto Geekz game. Just Overtown.*
