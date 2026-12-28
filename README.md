@@ -43,3 +43,5 @@ Converted from the original Python/Pygame desktop game to run in the browser (Py
 - Onyx G now folds every session into the shared recursive Arcade Profile (gg.arcade.v1) shared by all Ghetto Geekz games on this domain — repeat play builds your tier across the whole arcade, exportable later into the Ghetto Geekz game.
 *A Ghetto Geekz game. Just Overtown*.
 ---
+
+Dec 28, 2026 — Bug fixes: the HUD score now counts the kill points the pop-ups award (it stayed at 0), and the credits roll starts immediately and stays clear of the Arcade tier bar.
