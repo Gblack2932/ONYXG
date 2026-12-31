@@ -45,3 +45,5 @@ Converted from the original Python/Pygame desktop game to run in the browser (Py
 ---
 
 Dec 28, 2026 — Bug fixes: the HUD score now counts the kill points the pop-ups award (it stayed at 0), and the credits roll starts immediately and stays clear of the Arcade tier bar.
+
+Dec 30, 2026 — Music fix: the soundtrack no longer clips or distorts. All eight music tracks were re-leveled with headroom (they previously peaked over full scale) and the in-game music volume was balanced down so it sits under the sound effects.
