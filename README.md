@@ -54,3 +54,5 @@ Dec 30, 2026 — Audio build DEC30-C: the website conversion had squeezed the so
 
 
 Dec 30, 2026 — Flight frames fix: the fly animation frames were being sliced off the sprite sheet on the wrong grid, so flying up or down cycled through partial and double images. The fly frames are now cut to the real sprites and scaled uniformly, so the character stays one clean image in flight. The approved DEC30-C audio build is unchanged.
+
+Dec 31, 2026 — Health hearts fix: the health hearts in the upper left were typed font symbols, and the browser's fallback font doesn't carry that symbol, so the health row was invisible on phones. The hearts are now drawn shapes, identical in place and size, and show in every browser. The approved DEC30-C audio build and the flight frames fix are unchanged.
