@@ -49,3 +49,5 @@ Dec 28, 2026 — Bug fixes: the HUD score now counts the kill points the pop-ups
 Dec 30, 2026 — Music fix: the soundtrack no longer clips or distorts. All eight music tracks were re-leveled with headroom (they previously peaked over full scale) and the in-game music volume was balanced down so it sits under the sound effects.
 
 Dec 30, 2026 — Character flicker fix + deeper music cut: animation poses are now latched so the character no longer flickers when hovering or slowing down, animation frames share one anchor so they no longer pop in size, and the music sits lower (volume 0.25, tracks re-leveled to a consistent −22 dB).
+
+Dec 30, 2026 — Audio build DEC30-C: the website conversion had squeezed the soundtrack from stereo into mono, which pushed the bass into distortion on every song. The music is now rebuilt from the clean masters in full stereo at the mixer's own rate, the sound effects are normalized (jetpack, impact, power-up, gun, footsteps), and the audio buffer is larger for smoother browser playback. This build is tagged AUDIO BUILD DEC30-C on the start menu.
