@@ -51,3 +51,6 @@ Dec 30, 2026 — Music fix: the soundtrack no longer clips or distorts. All eigh
 Dec 30, 2026 — Character flicker fix + deeper music cut: animation poses are now latched so the character no longer flickers when hovering or slowing down, animation frames share one anchor so they no longer pop in size, and the music sits lower (volume 0.25, tracks re-leveled to a consistent −22 dB).
 
 Dec 30, 2026 — Audio build DEC30-C: the website conversion had squeezed the soundtrack from stereo into mono, which pushed the bass into distortion on every song. The music is now rebuilt from the clean masters in full stereo at the mixer's own rate, the sound effects are normalized (jetpack, impact, power-up, gun, footsteps), and the audio buffer is larger for smoother browser playback. This build is tagged AUDIO BUILD DEC30-C on the start menu.
+
+
+Dec 30, 2026 — Flight frames fix: the fly animation frames were being sliced off the sprite sheet on the wrong grid, so flying up or down cycled through partial and double images. The fly frames are now cut to the real sprites and scaled uniformly, so the character stays one clean image in flight. The approved DEC30-C audio build is unchanged.
