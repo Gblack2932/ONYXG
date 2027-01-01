@@ -438,7 +438,27 @@ frameborder="1"
 <!-- Ghetto Geekz shared Arcade Profile (gg.arcade.v1) -->
 <div id="gg-arcade-profile">ARCADE TIER: NEWCOMER - 1 PLAYS ACROSS THE ARCADE</div>
 <style>#gg-arcade-profile{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:10000;pointer-events:none;background:rgba(0,0,0,.78);color:#ffd700;border:1px solid #c0392b;border-radius:6px;padding:6px 12px;font:700 13px/1.4 Arial,sans-serif;letter-spacing:.06em;text-align:center;white-space:nowrap}</style>
-<script>(function(){try{document.getElementById('gg-arcade-profile').textContent='ARCADE TIER: NEWCOMER - 1 PLAYS ACROSS THE ARCADE';var k='gg.arcade.v1';var d=new Date().toISOString().slice(0,10);var p;try{p=JSON.parse(localStorage.getItem(k))}catch(e){p=null}if(!p||typeof p!==='object')p={v:1,sessions:0,plays:{juice:0,onyxg:0,fyh:0},clears:0,wins:0,firstSeen:null,lastSeen:null,days:[]};if(!p.plays||typeof p.plays!==='object')p.plays={juice:0,onyxg:0,fyh:0};p.v=1;p.sessions=(p.sessions||0)+1;p.plays.onyxg=(p.plays.onyxg||0)+1;if(!p.firstSeen)p.firstSeen=d;p.lastSeen=d;if(!Array.isArray(p.days))p.days=[];if(p.days.indexOf(d)<0)p.days.push(d);var t=(p.plays.juice||0)+(p.plays.onyxg||0)+(p.plays.fyh||0);p.tier=t>=60?'G-NATION FOUNDER':t>=30?'ARCADE LEGEND':t>=15?'BLOCK REGULAR':t>=5?'REGULAR':'NEWCOMER';try{localStorage.setItem(k,JSON.stringify(p))}catch(e){}var el=document.getElementById('gg-arcade-profile');if(el)el.textContent=(p.sessions>1?'WELCOME BACK - ':'')+'ARCADE TIER: '+p.tier+' - '+t+' PLAYS ACROSS THE ARCADE';}catch(e){}})();</script></body>
+<script>(function(){try{document.getElementById('gg-arcade-profile').textContent='ARCADE TIER: NEWCOMER - 1 PLAYS ACROSS THE ARCADE';var k='gg.arcade.v1';var d=new Date().toISOString().slice(0,10);var p;try{p=JSON.parse(localStorage.getItem(k))}catch(e){p=null}if(!p||typeof p!==='object')p={v:1,sessions:0,plays:{juice:0,onyxg:0,fyh:0},clears:0,wins:0,firstSeen:null,lastSeen:null,days:[]};if(!p.plays||typeof p.plays!==='object')p.plays={juice:0,onyxg:0,fyh:0};p.v=1;p.sessions=(p.sessions||0)+1;p.plays.onyxg=(p.plays.onyxg||0)+1;if(!p.firstSeen)p.firstSeen=d;p.lastSeen=d;if(!Array.isArray(p.days))p.days=[];if(p.days.indexOf(d)<0)p.days.push(d);var t=(p.plays.juice||0)+(p.plays.onyxg||0)+(p.plays.fyh||0);p.tier=t>=60?'G-NATION FOUNDER':t>=30?'ARCADE LEGEND':t>=15?'BLOCK REGULAR':t>=5?'REGULAR':'NEWCOMER';try{localStorage.setItem(k,JSON.stringify(p))}catch(e){}var el=document.getElementById('gg-arcade-profile');if(el)el.textContent=(p.sessions>1?'WELCOME BACK - ':'')+'ARCADE TIER: '+p.tier+' - '+t+' PLAYS ACROSS THE ARCADE';}catch(e){}})();</script>
+<section id="gg-comments" style="max-width:900px;margin:28px auto;padding:20px 16px;background:#14100d;border:1px solid #3a2c1c;border-radius:12px;">
+  <h2 style="margin:0 0 6px;color:#f5c518;">Player Feedback</h2>
+  <p style="margin:0 0 14px;color:#dddddd;">Played Onyx G vs Space Drones? Tell us what worked, what felt off, and what to fix next. Comments post to the game's GitHub Discussions, so you will sign in with GitHub to comment.</p>
+  <script src="https://giscus.app/client.js"
+        data-repo="Gblack2932/ONYXG"
+        data-repo-id="R_kgDOWkPxoQ"
+        data-category="Comments"
+        data-category-id="DIC_kwDOWkPxows4DO5G5"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="dark"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+  </script>
+</section>
+</body>
 </script>
 
 </body></html>
